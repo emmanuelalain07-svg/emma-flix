@@ -1,0 +1,69 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CinéExplorer - Découvrez vos films</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <h1>🎬 CinéExplorer</h1>
+            <a href="#accueil">Accueil</a>
+            <a href="#films">Films</a>
+            <a href="#favoris">Favoris</a>
+        </nav>
+    </header>
+
+    <section class="hero" id="accueil">
+        <div>
+            <h2>Votre prochaine aventure commence ici.</h2>
+            <p>Découvrez les meilleurs films et trouvez votre prochain coup de cœur.</p>
+            <a href="#films" class="hero-btn">Explorer les films</a>
+        </div>
+    </section>
+
+    <main>
+        <section id="films">
+            <h2>Explorer les films</h2>
+
+            <div class="filters">
+                <input type="text" id="search" placeholder="Rechercher un film...">
+
+                <select id="genre">
+                    <option value="Tous">Tous les genres</option>
+                    <option value="Action">Action</option>
+                    <option value="Science-fiction">Science-fiction</option>
+                    <option value="Animation">Animation</option>
+                    <option value="Aventure">Aventure</option>
+                    <option value="Drame">Drame</option>
+                </select>
+            </div>
+
+            <div id="movie-list" class="movie-grid"></div>
+        </section>
+
+        <section id="favoris">
+            <h2>❤️ Mes favoris</h2>
+            <div id="favorite-list" class="movie-grid"></div>
+        </section>
+    </main>
+
+    <div id="movie-modal" class="modal">
+        <div class="modal-content">
+            <button id="close-modal" class="close">&times;</button>
+            <div id="movie-details"></div>
+        </div>
+    </div>
+
+    <footer>
+        <p>© 2026 CinéExplorer - Tous droits réservés.</p>
+        <p>Votre univers cinéma.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
